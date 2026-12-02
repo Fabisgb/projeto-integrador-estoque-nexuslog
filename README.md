@@ -1,4 +1,4 @@
-FACULDADE GRAN (https://faculdade.grancursosonline.com.br/)
+FACULDADE GRAN (https://faculdade.grancursosonline.com.br/) /
 Projeto Integrador: Full Stack - Sistema de Controle de Estoque
 
 # 📦 NexusLog Suprimentos — Gestão Inteligente de Estoque & Fornecedores

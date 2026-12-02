@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 
-const API_URL = 'http://localhost:3001/produtos';
+const API_URL = 'https://diver-funny-peacock.abasthan.app/produtos';
 
 const CATEGORIAS_PADRAO = [
   'Eletrônicos',

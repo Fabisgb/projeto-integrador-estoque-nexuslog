@@ -6,7 +6,7 @@ import Produtos from './pages/Produtos';
 import Associacao from './pages/Associacao';
 import Movimentacoes from './pages/Movimentacoes';
 
-const API_BASE = 'http://localhost:3001';
+const API_BASE = 'https://diver-funny-peacock.abasthan.app';
 
 function App() {
   const [usuario, setUsuario] = useState(null);

@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 
-const API_URL = 'http://localhost:3001/fornecedores';
+const API_URL = 'https://diver-funny-peacock.abasthan.app/fornecedores';
 
 export default function Fornecedores({ aoAtualizarDados }) {
   const [fornecedores, setFornecedores] = useState([]);

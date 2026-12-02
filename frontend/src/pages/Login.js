@@ -18,7 +18,7 @@ export default function Login({ aoLogar }) {
     setCarregando(true);
 
     try {
-      const resp = await fetch('http://localhost:3001/login', {
+      const resp = await fetch('https://diver-funny-peacock.abasthan.app/login', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email, senha })
